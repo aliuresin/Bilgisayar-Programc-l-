@@ -1,2 +1,2 @@
-# Bilgisayar-Programc-l-
+# Bilgisayar-Programcılığı
 Kariyer Planlama ödevi
